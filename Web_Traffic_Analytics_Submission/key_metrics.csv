@@ -1,0 +1,8 @@
+Metric,Value,Calculation
+Users,6439,Distinct user_id; 1–31 October 2026
+Sessions,12480,Session rows; 1–31 October 2026
+Page views,32789,Page-view rows; 1–31 October 2026
+Average engagement time,102.9 sec,Mean engagement_time_sec; 1–31 October 2026
+Engagement rate,76.82%,Engaged sessions / sessions; 1–31 October 2026
+Bounce rate,23.18%,1 − engagement rate; 1–31 October 2026
+Purchase conversion,5.22%,"651 purchase sessions / 12,480 sessions; 1–31 October 2026"

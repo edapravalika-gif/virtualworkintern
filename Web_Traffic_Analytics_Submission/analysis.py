@@ -1,0 +1,12 @@
+import pandas as pd
+s = pd.read_csv('web_sessions.csv')
+h = pd.read_csv('page_views.csv')
+print('Users:', s.user_id.nunique())
+print('Sessions:', len(s))
+print('Page views:', len(h))
+print('Average engagement seconds:', s.engagement_time_sec.mean())
+print('Engagement rate:', (s.engaged_session == 'Yes').mean())
+print('Bounce rate:', (s.engaged_session == 'No').mean())
+print('Purchase conversion:', (s.purchased == 'Yes').mean())
+print('Top pages:', h.page_path.value_counts().head(5))
+print('Top sources:', s.channel.value_counts().head(3))
