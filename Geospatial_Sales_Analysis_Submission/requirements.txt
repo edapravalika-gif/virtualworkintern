@@ -1,0 +1,1 @@
+pandas\nnumpy\nmatplotlib\nplotly\npython-docx\nnbformat\n
